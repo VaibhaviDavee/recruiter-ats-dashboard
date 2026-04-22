@@ -1,3 +1,4 @@
+
 # 🚀 Recruiter ATS Dashboard
 
 ### AI-Powered Resume Screening System
@@ -26,9 +27,8 @@ Python • Streamlit • NumPy • OpenPyXL • NLP (rule-based)
 ## ▶️ Run Locally
 
 ```bash
-git clone https://github.com/VaibhaviDavee/Recruiter-ATS-Dashboard-Python-Streamlit-NLP.git
-cd Recruiter-ATS-Dashboard-Python-Streamlit-NLP
-
+git clone https://github.com/VaibhaviDavee/recruiter-ats-dashboard.git
+cd recruiter-ats-dashboard
 python -m venv .venv
 .venv\Scripts\activate
 
@@ -62,9 +62,7 @@ Upload resumes → Add Job Description → Get ranked candidates → Export resu
 
 ## 👨‍💻 Author
 
-Pradyum Karale
-[GitHub](https://github.com/PradyumKarale)
+Vaibhavi Dave
+[GitHub](https://github.com/VaibhaviDavee)
 
----
-
-If you want, I can make this **more attractive (with badges, icons, GIFs, or portfolio-style README)** 👍
+ 
